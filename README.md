@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi I'm Satyam Prajapati
 
-<!--
-**essatyam95-star/essatyam95-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Website Developer and Video Editor**
 
-Here are some ideas to get you started:
+I build websites and edit reels/short-form videos for creators and businesses.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I build
+
+- Websites for creators and businesses
+- Reel editing and short-form video editing
+- [Troll Platformer](https://verdant-puppy-c4fc30.netlify.app) - a game I built (verdant-puppy-c4fc30.netlify.app)
+- [Security Shield](https://github.com/essatyam95-star/security-shield) - repository: security-shield
+- Creator Shield - helping creators protect their accounts
+
+## Work with me
+
+DM **WORK** on Instagram [@satyamprajapati_29](https://www.instagram.com/satyamprajapati_29) to book.
